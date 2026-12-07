@@ -12,6 +12,19 @@ El personal del food truck registra pedidos y controla su preparación y entrega
 6. Consultar detalle.
 7. Avanzar estados y cancelar antes de entregar.
 
+## Catálogo ficticio de demostración
+
+El estudiante aprobó este menú ficticio exclusivamente para demostración y pruebas. Todos los productos comienzan disponibles. No constituye el menú productivo.
+
+| Producto | Descripción | Precio inicial | Disponibilidad |
+|---|---|---:|---|
+| Hamburguesa clásica | Carne, lechuga, tomate y aderezo | ARS 8.500 | Disponible |
+| Hamburguesa doble cheddar | Doble carne, doble cheddar y aderezo | ARS 11.500 | Disponible |
+| Lomito completo | Carne vacuna, jamón, queso, lechuga y tomate | ARS 10.500 | Disponible |
+| Papas fritas | Porción individual | ARS 3.500 | Disponible |
+| Papas cheddar | Papas fritas con salsa cheddar | ARS 4.800 | Disponible |
+| Gaseosa en lata | 354 ml | ARS 2.000 | Disponible |
+
 ## Excluido
 Autopedido público, pagos, facturación, delivery/repartidores, multi-local, alta/edición/eliminación de productos, edición o borrado de pedidos, reportes, promociones y autenticación/roles salvo que la consigna los exija.
 

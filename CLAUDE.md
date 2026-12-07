@@ -1,9 +1,15 @@
 # FoodFlow — Instrucciones del proyecto
 
-> Transparencia académica: este archivo conserva el nombre de la plantilla de referencia. El asistente utilizado es ChatGPT. No se utilizó Claude.
+> Transparencia académica: este archivo conserva el nombre de la plantilla de referencia. ChatGPT se utiliza para planificación, análisis de requisitos y revisión; Codex, para inspección del repositorio, asistencia técnica y modificaciones documentales. Claude no se utilizó. Las interacciones y evidencias se registrarán de forma auténtica.
 
 ## Objetivo y stack
-Aplicación interna para gestionar pedidos de un food truck. Stack propuesto: React + Vite, Node.js + Express, MongoDB + Mongoose.
+Aplicación interna para gestionar pedidos de un food truck. El stack y la arquitectura D-09 a D-13 están aprobados y registrados en `docs/decisiones.md`, pero todavía no están implementados.
+
+- Frontend: React + Vite.
+- Backend: Node.js + Express.
+- Persistencia: MongoDB + Mongoose.
+- Arquitectura: monorepo con `frontend/` y `backend/`.
+- Testing: Vitest, Supertest, React Testing Library y Playwright.
 
 ## Reglas
 1. Antes de escribir o modificar código, presentar un plan y esperar aprobación.
